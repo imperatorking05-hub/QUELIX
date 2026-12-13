@@ -1,0 +1,19 @@
+{
+"schemaVersion": 1,
+"id": "quelix",
+"version": "1.0.0",
+"name": "Quelix Client",
+"entrypoints": {
+"fabric": [
+{
+"adapter": "fabric",
+"value": "com.quelix.Quelix"
+}
+]
+},
+"depends": {
+"fabricloader": "",
+"minecraft": "1.21.1",
+"fabric-api": ""
+}
+}
